@@ -1,0 +1,7 @@
+{
+  "version": "2.0.0",
+  "notas": "Primera versión instalable de Consumo de barra.\n- Usuarios con PIN y roles (encargado general, encargado, dueño, organizadora).\n- Catálogo de bebidas editable, copias de seguridad y QR para conectar los celulares.\n- Se actualiza sola: el dueño o el encargado general ven el aviso y tocan \"Actualizar ahora\".\n- Botón \"Avisar un problema\" por WhatsApp.",
+  "instalador": "instaladores/Consumo de barra - Instalador 2.0.0.exe",
+  "tamano": 18700067,
+  "sha256": "020f5524f7e930b02f2462980c57ea2e36c3f13fce2586490e1e9273a1795b47"
+}
