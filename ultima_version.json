@@ -1,7 +1,7 @@
 {
-  "version": "2.0.1",
-  "notas": "Versión de prueba: sirve para probar la actualización automática desde el celular.\nNo cambia nada en el uso de la app.",
-  "instalador": "instaladores/Consumo de barra - Instalador 2.0.1.exe",
-  "tamano": 18692694,
-  "sha256": "3e92461634b43ff9d4b3422b9739b580539e8a84c39697b14704b7470c28eeee"
+  "version": "2.0.2",
+  "notas": "- Las versiones nuevas se ven al instante (antes GitHub podía tardar hasta 5 minutos en mostrarlas).\n- Se sacó el rol \"Consulta\" de la lista de usuarios.",
+  "instalador": "instaladores/Consumo de barra - Instalador 2.0.2.exe",
+  "tamano": 18695743,
+  "sha256": "b913e82255eaa454d1cdea8487d1828da2c75785aa00792ec643a5d9e0fd4b99"
 }
